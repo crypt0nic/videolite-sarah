@@ -10,7 +10,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: VideoLiteSarah-ipa
-          run-id: 50244632089
+          run-id: 50507749149
           github-token: ${{ secrets.GITHUB_TOKEN }}
       - name: Unzip IPA if needed
         run: |
@@ -23,4 +23,4 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_REPO: ${{ github.repository }}
         run: |
-          gh release create v1.0 VideoLiteSarah-unsigned.ipa --title "VideoLiteSarah v1.0" --notes "Unsigned VideoLiteSarah IPA with built-in adblock, from build run #1."
+          gh release create v2.0 VideoLiteSarah-unsigned.ipa --title "VideoLiteSarah v2.0" --notes "Unsigned VideoLiteSarah IPA with stronger adblock, from build run #3 (50507749149). Sideload with AltStore/SideStore/Feather."
